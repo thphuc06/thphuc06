@@ -203,6 +203,23 @@ Credentials can be verified on [LinkedIn](https://www.linkedin.com/in/ho%C3%A0ng
 
 ---
 
+## 🧩 LeetCode
+
+<p align="center">
+  <a href="https://leetcode.com/u/Phuc_code_ga/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&ext=heatmap" />
+      <img alt="LeetCode stats for Phuc_code_ga" src="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&ext=heatmap" width="500" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Phuc_code_ga/"><img src="https://img.shields.io/badge/LeetCode-Phuc__code__ga-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
+</p>
+
+---
+
 ## 🛠️ Tech stack
 
 <p align="center">
