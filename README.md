@@ -208,9 +208,18 @@ Credentials can be verified on [LinkedIn](https://www.linkedin.com/in/ho%C3%A0ng
 <p align="center">
   <a href="https://leetcode.com/u/Phuc_code_ga/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&ext=heatmap" />
-      <img alt="LeetCode stats for Phuc_code_ga" src="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&ext=heatmap" width="500" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=dark&font=JetBrains%20Mono&hide=ranking" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&hide=ranking" />
+      <img alt="LeetCode stats for Phuc_code_ga" src="https://leetcard.jacoblin.cool/Phuc_code_ga?theme=light&font=JetBrains%20Mono&hide=ranking" width="500" />
+    </picture>
+  </a>
+</p>
+<p align="center">
+  <a href="https://leetcode.com/u/Phuc_code_ga/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga&theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga" />
+      <img alt="LeetCode badges for Phuc_code_ga" src="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga" width="400" />
     </picture>
   </a>
 </p>
