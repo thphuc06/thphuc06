@@ -215,13 +215,14 @@ Credentials can be verified on [LinkedIn](https://www.linkedin.com/in/ho%C3%A0ng
   </a>
 </p>
 <p align="center">
-  <a href="https://leetcode.com/u/Phuc_code_ga/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga" />
-      <img alt="LeetCode badges for Phuc_code_ga" src="https://leetcode-badge-showcase.vercel.app/api?username=Phuc_code_ga" width="400" />
-    </picture>
-  </a>
+  <img src="https://assets.leetcode.com/static_assets/marketing/lg365.png" width="56" alt="365 Days Badge" title="365 Days Badge" />
+  <img src="https://assets.leetcode.com/static_assets/others/2025_lg.png" width="56" alt="Annual Badge 2025" title="Annual Badge 2025" />
+  <img src="https://assets.leetcode.com/static_assets/others/lg200.png" width="56" alt="200 Days Badge 2025" title="200 Days Badge 2025" />
+  <img src="https://assets.leetcode.com/static_assets/others/lg25100.png" width="56" alt="100 Days Badge 2025" title="100 Days Badge 2025" />
+  <img src="https://assets.leetcode.com/static_assets/others/lg2550.png" width="56" alt="50 Days Badge 2025" title="50 Days Badge 2025" />
+  <img src="https://assets.leetcode.com/static_assets/others/50_1080_1080.png" width="56" alt="50 Days Badge 2026" title="50 Days Badge 2026" />
+  <img src="https://leetcode.com/static/images/badges/dcc-2025-2.png" width="56" alt="Feb LeetCoding Challenge 2025" title="Feb LeetCoding Challenge 2025" />
+  <img src="https://assets.leetcode.com/static_assets/others/Top_SQL_50.png" width="56" alt="Top SQL 50" title="Top SQL 50" />
 </p>
 <p align="center">
   <a href="https://leetcode.com/u/Phuc_code_ga/"><img src="https://img.shields.io/badge/LeetCode-Phuc__code__ga-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile" /></a>
